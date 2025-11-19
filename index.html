@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TS Project Assignment</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header id="main-header">
+        <h1>Мій сайт</h1>
+    </header>
+
+    <main>
+        <section class="content">
+            <button id="modal-btn">Відкрити модал</button>
+            <button id="load-data-btn">Завантажити дані</button>
+        </section>
+
+        <section id="data-container" class="grid-container">
+        </section>
+    </main>
+
+    <div id="my-modal" class="modal hidden">
+       <div class="modal-content">
+         <span id="close-modal">Закрити</span>
+         <h2>Модальне вікно</h2>
+         <p>Тут можна показувати довільний контент.</p>
+       </div>
+    </div>
+
+    <script src="dist/index.js"></script>
+</body>
+</html>
