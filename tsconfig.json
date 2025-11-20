@@ -4,6 +4,7 @@
     "outDir": "./dist",
     "target": "es6",
     "module": "es2015",
+    "moduleResolution": "node",
     "lib": ["dom", "es6", "dom.iterable"],
     "strict": true,
     "noImplicitAny": true,
